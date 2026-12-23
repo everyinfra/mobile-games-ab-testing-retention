@@ -62,7 +62,7 @@ sample = pd.read_csv("data/sample_1k.csv")
 
 ## Query Live Updates Directly from AI Agents & API
 
-Use these Parquet files for historical baselines, and query today's live incremental records straight via [EveryInfra Unified Data API & MCP](https://everyinfra.com/?ref=g3-gh-abtest-b&utm_source=github&utm_medium=dataset&utm_campaign=mobile-games-ab-testing-retention) — Benchmark growth experiments and collect live user feedback across 121 platforms.
+Use these Parquet files for historical baselines, and query today's live incremental records straight via [EveryInfra Unified Data API & MCP](https://everyinfra.com/?ref=g3-gh-abtest-b&utm_source=github&utm_medium=dataset&utm_campaign=mobile-games-ab-testing-retention) — Benchmark growth experiments and collect live user feedback across 156 platforms (1,595 APIs).
 
 ```bash
 export EVERYINFRA_API_KEY="your_key"
